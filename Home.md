@@ -10,8 +10,8 @@ That’s exactly why I’m working on this project – to create an alarm app th
 
 - 🛠️ Complete control over how the app looks and feels.
 - 🔊 The freedom to choose **my** alarm sounds (bye-bye to the default ones!).
-- 🎨 An interface that actually looks cool (or at least i'll try it).
-- ⏰ Plus, fun features like reminders and repeat alarms that make sense for *me*.
+- 🎨 An interface that actually looks cool (or at least I'll try it).
+- ⏰ Plus, fun features like gradual alarms that help you wake up and don't make it painful 😩.
 
 ## What’s the Goal? 🎯
 
@@ -23,10 +23,6 @@ I want it to be easy to use, but also customizable enough that I can adjust it t
 - Change the interface to something that feels right for me (bye default themes) 🎨
 - Add cool extra features like repeat alarms or reminders (for those days when you need *a little extra nudge*) 📅
 - Make sure it’s user-friendly and actually enjoyable to use! ✨
-
-## How’s the Project Going? 🚀
-
-I’m currently building the app for **Android** using **Java**. It’s still in the early stages, but I’ve got the basic alarm functionality working, and I’m ready to add more cool stuff as I go! 😄
 
 ## Technologies I’m Using 🔧
 
