@@ -10,7 +10,7 @@ That’s exactly why I’m working on this project – to create an alarm app th
 
 - 🛠️ Complete control over how the app looks and feels.
 - 🔊 The freedom to choose **my** alarm sounds (bye-bye to the default ones!).
-- 🎨 An interface that actually looks cool (not a boring square).
+- 🎨 An interface that actually looks cool (or at least i'll try it).
 - ⏰ Plus, fun features like reminders and repeat alarms that make sense for *me*.
 
 ## What’s the Goal? 🎯
@@ -34,8 +34,4 @@ I’m currently building the app for **Android** using **Java**. It’s still in
 - **Java**: My go-to programming language for app logic. ☕
 - **XML**: To make the app look pretty (fingers crossed)! 🌟
 
-## Wanna Contribute? 🤝
-
-Got ideas? Want to help out? 🙌 I’d love your input! If you think of something cool that could improve the app, **please** open an **issue** or send a **pull request** with new features, improvements, or fixes. Let's make this app awesome together! 💪
-
-Thanks for checking out my project! Let’s build the **best alarm app ever**! 🏆
+Thanks for checking out my project!
